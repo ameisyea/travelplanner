@@ -1,0 +1,106 @@
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+    background: #0f0c29;
+    background: linear-gradient(135deg, #0f0c29, #302b63, #24243e);
+    color: #fff;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    padding: 20px;
+    min-height: 100vh;
+}
+
+header { text-align: center; margin: 40px 0; }
+header h1 { font-size: 2.8rem; color: #00d2ff; text-shadow: 0 0 15px rgba(0,210,255,0.4); }
+
+.main-content {
+    display: flex;
+    flex-direction: row;
+    gap: 25px;
+    max-width: 1100px;
+    margin: 0 auto;
+}
+
+.card {
+    background: rgba(255, 255, 255, 0.07);
+    backdrop-filter: blur(12px);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: 25px;
+    padding: 30px;
+    flex: 1;
+}
+
+.map-wrapper { 
+    border-radius: 20px; 
+    overflow: hidden; 
+    margin-top: 20px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+}
+
+/* INPUT STYLING */
+.input-group label {
+    display: block;
+    margin-top: 15px;
+    font-size: 0.9rem;
+    color: #00d2ff;
+}
+
+.input-group input {
+    width: 100%;
+    padding: 14px;
+    margin-top: 5px;
+    border-radius: 12px;
+    border: none;
+    background: rgba(255, 255, 255, 0.95);
+    font-size: 1rem;
+    color: #333;
+}
+
+button {
+    width: 100%;
+    padding: 15px;
+    margin-top: 25px;
+    background: #00d2ff;
+    border: none;
+    border-radius: 12px;
+    font-weight: bold;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+button:hover { background: #3a7bd5; transform: scale(1.02); }
+
+.result-box {
+    margin-top: 30px;
+    padding: 20px;
+    background: rgba(0, 0, 0, 0.3);
+    border-radius: 15px;
+    text-align: center;
+}
+
+footer {
+    text-align: center;
+    padding: 50px 0;
+    opacity: 0.6; 
+    font-size: 0.9rem;
+}
+
+footer b {
+    color: #00d2ff; 
+    text-transform: uppercase; 
+}
+
+#hasil { font-size: 1.5rem; color: #00d2ff; }
+#status { margin-top: 10px; font-weight: bold; font-size: 1.1rem; }
+
+footer { text-align: center; padding: 50px 0; opacity: 0.6; font-size: 0.9rem; }
+
+@media (max-width: 850px) {
+    .main-content {
+        flex-direction: column;
+    }
+    
+    header h1 { font-size: 2rem; }
+    
+    .card { padding: 20px; }
+}
